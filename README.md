@@ -22,7 +22,7 @@ SEARCH 'Figma API post comment endpoint documentation' (54 tokens)
 READ https://www.figma.com/developers/api#post-comments-endpoint (385 tokens)
 ```
 
-For more complex situations, the LLM will try to refine it's prompt as it reads results. For example:
+For more complex situations, the LLM will try to refine its prompt as it reads results. For example:
 ```
 SEARCH 'n8n merge node vs Code node multiple inputs best practices' (126)
 READ https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.merge/#merge (4961)
